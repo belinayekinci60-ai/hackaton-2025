@@ -1,0 +1,2439 @@
+</style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="container">
+            <div class="logo" onclick="scrollToSection('hero')">TextileCircle</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="scrollToSection('hero')">Ana Sayfa</a></li>
+                <li><a href="#" onclick="scrollToSection('about')">Hakkımızda</a></li>
+                <li><a href="#" onclick="scrollToSection('problems')">Problemler</a></li>
+                <li><a href="#" onclick="scrollToSection('solutions')">Çözümler</a></li>
+                <li><a href="#" onclick="scrollToSection('team')">Takım</a></li>
+                <li><a href="#" onclick="scrollToSection('pricing')">Fiyatlar</a></li>
+                <li><a href="#" onclick="scrollToSection('faq')">S.S.S</a></li>
+                <li><a href="#" onclick="scrollToSection('contact')">İletişim</a></li>
+                <li><a href="#" onclick="scrollToSection('wardrobe-calculator')">Gardırop Hesaplayıcı</a></li>
+                <li>
+                    <div class="language-selector">
+                        <button class="language-btn" onclick="toggleLanguageDropdown()">
+                            🌍 <span id="currentLang">TR</span> ▼
+                        </button>
+                        <div class="language-dropdown">
+                            <div class="language-option" onclick="changeLanguage('tr')">🇹🇷 Türkçe</div>
+                            <div class="language-option" onclick="changeLanguage('en')">🇺🇸 English</div>
+                            <div class="language-option" onclick="changeLanguage('de')">🇩🇪 Deutsch</div>
+                            <div class="language-option" onclick="changeLanguage('fr')">🇫🇷 Français</div>
+                            <div class="language-option" onclick="changeLanguage('es')">🇪🇸 Español</div>
+                            <div class="language-option" onclick="changeLanguage('it')">🇮🇹 Italiano</div>
+                            <div class="language-option" onclick="changeLanguage('ar')">🇸🇦 العربية</div>
+                            <div class="language-option" onclick="changeLanguage('zh')">🇨🇳 中文</div>
+                            <div class="language-option" onclick="changeLanguage('ja')">🇯🇵 日本語</div>
+                            <div class="language-option" onclick="changeLanguage('ru')">🇷🇺 Русский</div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="circular-animation">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <h1 data-translate="hero.title">TextileCircle</h1>
+            <p data-translate="hero.subtitle">Tekstil endüstrisinde sürdürülebilir gelecek için devrim niteliğinde çözümler sunuyoruz</p>
+            
+            <div class="three-pillars">
+                <div class="pillar reduce">
+                    <span class="pillar-icon">📉</span>
+                    <h3 data-translate="hero.reduce">AZALT</h3>
+                    <p data-translate="hero.reduce_desc">Tüketimi azalt</p>
+                </div>
+                <div class="pillar reuse">
+                    <span class="pillar-icon">♻️</span>
+                    <h3 data-translate="hero.reuse">YENİDEN KULLAN</h3>
+                    <p data-translate="hero.reuse_desc">Değeri koru</p>
+                </div>
+                <div class="pillar recycle">
+                    <span class="pillar-icon">🔄</span>
+                    <h3 data-translate="hero.recycle">GERİ DÖNÜŞTÜR</h3>
+                    <p data-translate="hero.recycle_desc">Kaynağa çevir</p>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#" class="cta-button" onclick="scrollToSection('solutions')" data-translate="hero.get_started">Başlayın</a>
+                <a href="#" class="cta-button secondary" onclick="scrollToSection('about')" data-translate="hero.learn_more">Daha Fazla Öğren</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-translate="about.title">Tekstil Geleceğini Yeniden Şekillendiriyoruz</h2>
+                    <p data-translate="about.description1">TextileCircle, tekstil endüstrisinin çevre üzerindeki etkisini minimize etmek ve sürdürülebilir bir gelecek inşa etmek için kurulmuş öncü bir teknoloji şirketidir.</p>
+                    <p data-translate="about.description2">İleri teknoloji çözümlerimiz ile tekstil atıklarını değerli kaynaklara dönüştürüyor, dairesel ekonomi prensiplerine uygun üretim modellerini hayata geçiriyoruz.</p>
+                    <ul class="about-features">
+                        <li data-translate="about.feature1">%90'a kadar atık azaltımı</li>
+                        <li data-translate="about.feature2">Enerji verimliliğinde %80 artış</li>
+                        <li data-translate="about.feature3">Su kullanımında %70 tasarruf</li>
+                        <li data-translate="about.feature4">Karbon ayak izinde %60 azalma</li>
+                        <li data-translate="about.feature5">100% geri dönüştürülebilir çözümler</li>
+                    </ul>
+                    <a href="#" class="cta-button" onclick="scrollToSection('contact')" data-translate="about.contact">Bizimle İletişime Geçin</a>
+                </div>
+                <div class="about-visual">
+                    🌍
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems" id="problems">
+        <div class="container problems-content">
+            <h2 class="section-title" data-translate="problems.title">Tekstil Endüstrisinin Sorunları</h2>
+            <p class="section-subtitle" data-translate="problems.subtitle">Mevcut tekstil üretim modellerinin çevre ve toplum üzerindeki olumsuz etkileri</p>
+            
+            <div class="problem-stats">
+                <div class="problem-stat">
+                    <div class="icon">🌊</div>
+                    <h3 data-translate="problems.water_stat">2.700L</h3>
+                    <p data-translate="problems.water_desc">Bir adet pamuklu t-shirt için gereken su miktarı</p>
+                </div>
+                <div class="problem-stat">
+                    <div class="icon">🗑️</div>
+                    <h3 data-translate="problems.waste_stat">92 Milyon Ton</h3>
+                    <p data-translate="problems.waste_desc">Yıllık küresel tekstil atığı</p>
+                </div>
+                <div class="problem-stat">
+                    <div class="icon">☁️</div>
+                    <h3 data-translate="problems.emission_stat">%10</h3>
+                    <p data-translate="problems.emission_desc">Küresel karbon emisyonlarının tekstil payı</p>
+                </div>
+                <div class="problem-stat">
+                    <div class="icon">⏱️</div>
+                    <h3 data-translate="problems.decompose_stat">200 Yıl</h3>
+                    <p data-translate="problems.decompose_desc">Sentetik tekstillerin doğada çözünme süresi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <h2 class="section-title" data-translate="solutions.title">Bizim Çözümlerimiz</h2>
+            <p class="section-subtitle" data-translate="solutions.subtitle">Sürdürülebilir tekstil üretimi için yenilikçi teknolojiler</p>
+            
+            <div class="solutions-grid">
+                <div class="solution-card reduce">
+                    <div class="icon">📉</div>
+                    <h3 data-translate="solutions.reduce_title">Akıllı Azaltım</h3>
+                    <p data-translate="solutions.reduce_desc">Yapay zeka destekli üretim optimizasyonu ile kaynak kullanımını minimuma indiriyoruz.</p>
+                    <ul class="solution-methods">
+                        <li data-translate="solutions.reduce_method1">Otomatik talep tahmini</li>
+                        <li data-translate="solutions.reduce_method2">Üretim süreç optimizasyonu</li>
+                        <li data-translate="solutions.reduce_method3">Stok yönetimi sistemleri</li>
+                        <li data-translate="solutions.reduce_method4">Enerji verimliliği analizi</li>
+                    </ul>
+                </div>
+                <div class="solution-card reuse">
+                    <div class="icon">♻️</div>
+                    <h3 data-translate="solutions.reuse_title">Döngüsel Yeniden Kullanım</h3>
+                    <p data-translate="solutions.reuse_desc">Mevcut tekstil ürünlerini yeni değerli ürünlere dönüştürme teknolojileri.</p>
+                    <ul class="solution-methods">
+                        <li data-translate="solutions.reuse_method1">Lif ayırma teknolojileri</li>
+                        <li data-translate="solutions.reuse_method2">Kimyasal geri dönüşüm</li>
+                        <li data-translate="solutions.reuse_method3">Upcycling süreçleri</li>
+                        <li data-translate="solutions.reuse_method4">Kalite koruma sistemleri</li>
+                    </ul>
+                </div>
+                <div class="solution-card recycle">
+                    <div class="icon">🔄</div>
+                    <h3 data-translate="solutions.recycle_title">İleri Geri Dönüşüm</h3>
+                    <p data-translate="solutions.recycle_desc">Moleküler seviyede geri dönüşüm ile orijinal kalitede yeni lifler üretiyoruz.</p>
+                    <ul class="solution-methods">
+                        <li data-translate="solutions.recycle_method1">Moleküler ayrıştırma</li>
+                        <li data-translate="solutions.recycle_method2">Bio-kimyasal işlemler</li>
+                        <li data-translate="solutions.recycle_method3">Nanotekn0loji uygulamaları</li>
+                        <li data-translate="solutions.recycle_method4">Sıfır atık sistemleri</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <h2 class="section-title" data-translate="team.title">Uzman Ekibimiz</h2>
+            <p class="section-subtitle" data-translate="team.subtitle">Tekstil ve teknoloji alanında deneyimli profesyonellerimiz</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">👨‍🔬</div>
+                    <h4 data-translate="team.ceo_name">Dr. Ahmet Yılmaz</h4>
+                    <div class="role" data-translate="team.ceo_role">Kurucu & CEO</div>
+                    <p data-translate="team.ceo_desc">20 yıl tekstil teknolojileri deneyimi, MIT Kimya Mühendisliği PhD</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👩‍💼</div>
+                    <h4 data-translate="team.cto_name">Eng. Fatma Özkan</h4>
+                    <div class="role" data-translate="team.cto_role">Teknoloji Direktörü</div>
+                    <p data-translate="team.cto_desc">15 yıl AR-GE deneyimi, sürdürülebilir teknoloji uzmanı</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👨‍💻</div>
+                    <h4 data-translate="team.head_engineer_name">Meh. Ali Demir</h4>
+                    <div class="role" data-translate="team.head_engineer_role">Baş Mühendis</div>
+                    <p data-translate="team.head_engineer_desc">10 yıl endüstriyel otomasyon ve AI çözümleri deneyimi</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">👩‍🌾</div>
+                    <h4 data-translate="team.sustainability_name">Dr. Ayşe Kaya</h4>
+                    <div class="role" data-translate="team.sustainability_role">Sürdürülebilirlik Uzmanı</div>
+                    <p data-translate="team.sustainability_desc">Çevre bilimleri doktorası, yaşam döngü analizi uzmanı</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-translate="pricing.title">Fiyatlandırma Planları</h2>
+            <p class="section-subtitle" data-translate="pricing.subtitle">İşletme büyüklüğünüze uygun esnek çözümler</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h4 data-translate="pricing.basic_title">Başlangıç</h4>
+                        <div class="pricing-price">₺15,000</div>
+                        <div class="pricing-period" data-translate="pricing.monthly">/aylık</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li data-translate="pricing.basic_feature1">Temel atık analizi</li>
+                            <li data-translate="pricing.basic_feature2">Aylık raporlama</li>
+                            <li data-translate="pricing.basic_feature3">Email desteği</li>
+                            <li data-translate="pricing.basic_feature4">5 kullanıcı hesabı</li>
+                            <li data-translate="pricing.basic_feature5">Temel dashboard</li>
+                        </ul>
+                        <button class="pricing-button" onclick="contactForPlan('basic')" data-translate="pricing.choose_plan">Plan Seç</button>
+                    </div>
+                </div>
+                
+                <div class="pricing-card premium featured">
+                    <div class="featured-badge" data-translate="pricing.most_popular">En Popüler</div>
+                    <div class="pricing-header">
+                        <h4 data-translate="pricing.premium_title">Profesyonel</h4>
+                        <div class="pricing-price">₺45,000</div>
+                        <div class="pricing-period" data-translate="pricing.monthly">/aylık</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li data-translate="pricing.premium_feature1">İleri düzey AI analizi</li>
+                            <li data-translate="pricing.premium_feature2">Haftalık raporlama</li>
+                            <li data-translate="pricing.premium_feature3">7/24 telefon desteği</li>
+                            <li data-translate="pricing.premium_feature4">25 kullanıcı hesabı</li>
+                            <li data-translate="pricing.premium_feature5">Özelleştirilebilir dashboard</li>
+                            <li data-translate="pricing.premium_feature6">API entegrasyonu</li>
+                        </ul>
+                        <button class="pricing-button" onclick="contactForPlan('premium')" data-translate="pricing.choose_plan">Plan Seç</button>
+                    </div>
+                </div>
+                
+                <div class="pricing-card enterprise">
+                    <div class="pricing-header">
+                        <h4 data-translate="pricing.enterprise_title">Kurumsal</h4>
+                        <div class="pricing-price" data-translate="pricing.custom">Özel</div>
+                        <div class="pricing-period" data-translate="pricing.contact">İletişim</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li data-translate="pricing.enterprise_feature1">Tam özelleştirme</li>
+                            <li data-translate="pricing.enterprise_feature2">Gerçek zamanlı monitoring</li>
+                            <li data-translate="pricing.enterprise_feature3">Özel hesap yöneticisi</li>
+                            <li data-translate="pricing.enterprise_feature4">Sınırsız kullanıcı</li>
+                            <li data-translate="pricing.enterprise_feature5">Özel eğitim programı</li>
+                            <li data-translate="pricing.enterprise_feature6">SLA garantisi</li>
+                        </ul>
+                        <button class="pricing-button" onclick="contactForPlan('enterprise')" data-translate="pricing.contact_us">İletişime Geç</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wardrobe Calculator Section -->
+    <section class="wardrobe-calculator" id="wardrobe-calculator">
+        <div class="container">
+            <div style="height: 80px;"></div> <!-- Extra spacer -->
+            <h2 class="section-title" data-translate="calculator.title">Gardırop Çevre Etkisi Hesaplayıcı</h2>
+            <p class="section-subtitle" data-translate="calculator.subtitle">Gardırobunuzdaki kıyafetlerin çevre üzerindeki etkisini keşfedin ve sürdürülebilir alternatifleri öğrenin</p>
+            
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <h3 data-translate="calculator.form_title">Gardırobunuzu Analiz Edin</h3>
+                    
+                    <div class="clothing-category">
+                        <div class="category-header">
+                            <span class="category-icon">👕</span>
+                            <h4 class="category-title" data-translate="calculator.tops">Üst Giyim</h4>
+                        </div>
+                        <div class="material-inputs">
+                            <div class="material-input">
+                                <label data-translate="calculator.cotton">Pamuk</label>
+                                <input type="number" id="cotton-tops" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.polyester">Polyester</label>
+                                <input type="number" id="polyester-tops" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.wool">Yün</label>
+                                <input type="number" id="wool-tops" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.synthetic">Sentetik</label>
+                                <input type="number" id="synthetic-tops" placeholder="0" min="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="clothing-category">
+                        <div class="category-header">
+                            <span class="category-icon">👖</span>
+                            <h4 class="category-title" data-translate="calculator.bottoms">Alt Giyim</h4>
+                        </div>
+                        <div class="material-inputs">
+                            <div class="material-input">
+                                <label data-translate="calculator.denim">Denim</label>
+                                <input type="number" id="denim-bottoms" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.cotton">Pamuk</label>
+                                <input type="number" id="cotton-bottoms" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.polyester">Polyester</label>
+                                <input type="number" id="polyester-bottoms" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.other">Diğer</label>
+                                <input type="number" id="other-bottoms" placeholder="0" min="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="clothing-category">
+                        <div class="category-header">
+                            <span class="category-icon">👗</span>
+                            <h4 class="category-title" data-translate="calculator.dresses">Elbise & Etek</h4>
+                        </div>
+                        <div class="material-inputs">
+                            <div class="material-input">
+                                <label data-translate="calculator.cotton">Pamuk</label>
+                                <input type="number" id="cotton-dresses" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.silk">İpek</label>
+                                <input type="number" id="silk-dresses" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.polyester">Polyester</label>
+                                <input type="number" id="polyester-dresses" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.viscose">Viskon</label>
+                                <input type="number" id="viscose-dresses" placeholder="0" min="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="clothing-category">
+                        <div class="category-header">
+                            <span class="category-icon">🧥</span>
+                            <h4 class="category-title" data-translate="calculator.outerwear">Dış Giyim</h4>
+                        </div>
+                        <div class="material-inputs">
+                            <div class="material-input">
+                                <label data-translate="calculator.leather">Deri</label>
+                                <input type="number" id="leather-outerwear" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.down">Kaz Tüyü</label>
+                                <input type="number" id="down-outerwear" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.wool">Yün</label>
+                                <input type="number" id="wool-outerwear" placeholder="0" min="0">
+                            </div>
+                            <div class="material-input">
+                                <label data-translate="calculator.synthetic">Sentetik</label>
+                                <input type="number" id="synthetic-outerwear" placeholder="0" min="0">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="calculate-button" onclick="calculateImpact()" data-translate="calculator.calculate">Çevre Etkisini Hesapla</button>
+                </div>
+
+                <div class="impact-results" id="impact-results">
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🌱</div>
+                        <h3 data-translate="calculator.empty_title">Hesaplama Bekleniyor</h3>
+                        <p data-translate="calculator.empty_desc">Gardırobunuzdaki kıyafet sayılarını girin ve "Hesapla" butonuna tıklayın</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-translate="faq.title">Sıkça Sorulan Sorular</h2>
+            <p class="section-subtitle" data-translate="faq.subtitle">Merak ettiğiniz konularda detaylı yanıtlar</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-translate="faq.question1">TextileCircle nasıl çalışır?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-translate="faq.answer1">TextileCircle, yapay zeka ve ileri teknoloji çözümleri kullanarak tekstil üretim süreçlerinizi analiz eder ve optimize eder. Sistemimiz, atık azaltma, enerji verimliliği ve geri dönüşüm konularında size rehberlik sağlar.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-translate="faq.question2">Hangi tür tekstil işletmeleri ile çalışıyorsunuz?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-translate="faq.answer2">Küçük atölyelerden büyük fabrikalar, moda markalarından ev tekstili üreticilerine kadar her ölçekteki tekstil işletmesi ile çalışıyoruz. Çözümlerimizi işletme büyüklüğünüze göre özelleştiriyoruz.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-translate="faq.question3">Yatırımın geri dönüş süresi ne kadar?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-translate="faq.answer3">Çoğu müşterimiz 12-18 ay içinde yatırımlarını geri kazanmaktadır. Enerji tasarrufu, atık azaltımı ve verimlilik artışı ile elde edilen kazanımlar hızla maliyeti karşılar.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-translate="faq.question4">Teknik destek sağlıyor musunuz?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-translate="faq.answer4">Evet, tüm planlarımızda kapsamlı teknik destek bulunmaktadır. Profesyonel ve Kurumsal planlarda 7/24 destek, Başlangıç planında ise çalışma saatleri içinde destek sağlanır.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-translate="faq.question5">Çevre sertifikalarınız var mı?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-translate="faq.answer5">ISO 14001 çevre yönetimi, OEKO-TEX ve CRADLE TO CRADLE sertifikalarımız bulunmaktadır. Ayrıca B-Corp sertifikasyon sürecindeyiz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-translate="contact.title">İletişim</h2>
+            <p class="section-subtitle" data-translate="contact.subtitle">Sürdürülebilir tekstil geleceği için bugün harekete geçin</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-translate="contact.info_title">İletişim Bilgileri</h3>
+                    
+                    <div class="contact-item">
+                        <div class="icon">📍</div>
+                        <div>
+                            <h4 data-translate="contact.address_title">Adres</h4>
+                            <p data-translate="contact.address">Kayseri Organize Sanayi Bölgesi, 1. Cadde No: 42, Kayseri, Türkiye</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon">📞</div>
+                        <div>
+                            <h4 data-translate="contact.phone_title">Telefon</h4>
+                            <p>+90 352 123 45 67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon">✉️</div>
+                        <div>
+                            <h4 data-translate="contact.email_title">E-posta</h4>
+                            <p>info@textilecircle.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon">🕒</div>
+                        <div>
+                            <h4 data-translate="contact.hours_title">Çalışma Saatleri</h4>
+                            <p data-translate="contact.hours">Pazartesi - Cuma: 08:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 data-translate="contact.form_title">Bizimle İletişime Geçin</h3>
+                    <form onsubmit="submitContactForm(event)">
+                        <div class="form-group">
+                            <label data-translate="contact.name_label">Ad Soyad *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-translate="contact.company_label">Şirket</label>
+                            <input type="text" id="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-translate="contact.email_label">E-posta *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-translate="contact.phone_label">Telefon</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-translate="contact.message_label">Mesaj *</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-button" data-translate="contact.send_button">Mesaj Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TextileCircle</h3>
+                    <p data-translate="footer.description">Tekstil endüstrisinde sürdürülebilir gelecek için öncü teknoloji çözümleri sunan yenilikçi şirket.</p>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn">📧</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="Facebook">👥</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-translate="footer.solutions">Çözümlerimiz</h3>
+                    <ul>
+                        <li><a href="#" onclick="scrollToSection('solutions')" data-translate="footer.smart_reduction">Akıllı Azaltım</a></li>
+                        <li><a href="#" onclick="scrollToSection('solutions')" data-translate="footer.circular_reuse">Döngüsel Yeniden Kullanım</a></li>
+                        <li><a href="#" onclick="scrollToSection('solutions')" data-translate="footer.advanced_recycling">İleri Geri Dönüşüm</a></li>
+                        <li><a href="#" onclick="scrollToSection('pricing')" data-translate="footer.consulting">Danışmanlık Hizmetleri</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-translate="footer.company">Şirket</h3>
+                    <ul>
+                        <li><a href="#" onclick="scrollToSection('about')" data-translate="footer.about">Hakkımızda</a></li>
+                        <li><a href="#" onclick="scrollToSection('team')" data-translate="footer.team">Ekibimiz</a></li>
+                        <li><a href="#" onclick="scrollToSection('contact')" data-translate="footer.career">Kariyer</a></li>
+                        <li><a href="#" onclick="scrollToSection('contact')" data-translate="footer.press">Basın</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-translate="footer.support">Destek</h3>
+                    <ul>
+                        <li><a href="#" onclick="scrollToSection('faq')" data-translate="footer.faq">S.S.S</a></li>
+                        <li><a href="#" onclick="scrollToSection('contact')" data-translate="footer.contact">İletişim</a></li>
+                        <li><a href="#" data-translate="footer.documentation">Dökümantasyon</a></li>
+                        <li><a href="#" data-translate="footer.privacy">Gizlilik Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 TextileCircle. <span data-translate="footer.rights">Tüm hakları saklıdır.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Translations data
+        const translations = {
+            tr: {
+                'hero.title': 'TextileCircle',
+                'hero.subtitle': 'Tekstil endüstrisinde sürdürülebilir gelecek için devrim niteliğinde çözümler sunuyoruz',
+                'hero.reduce': 'AZALT',
+                'hero.reduce_desc': 'Tüketimi azalt',
+                'hero.reuse': 'YENİDEN KULLAN',
+                'hero.reuse_desc': 'Değeri koru',
+                'hero.recycle': 'GERİ DÖNÜŞTÜR',
+                'hero.recycle_desc': 'Kaynağa çevir',
+                'hero.get_started': 'Başlayın',
+                'hero.learn_more': 'Daha Fazla Öğren',
+                'about.title': 'Tekstil Geleceğini Yeniden Şekillendiriyoruz',
+                'about.description1': 'TextileCircle, tekstil endüstrisinin çevre üzerindeki etkisini minimize etmek ve sürdürülebilir bir gelecek inşa etmek için kurulmuş öncü bir teknoloji şirketidir.',
+                'about.description2': 'İleri teknoloji çözümlerimiz ile tekstil atıklarını değerli kaynaklara dönüştürüyor, dairesel ekonomi prensiplerine uygun üretim modellerini hayata geçiriyoruz.',
+                'about.feature1': '%90\'a kadar atık azaltımı',
+                'about.feature2': 'Enerji verimliliğinde %80 artış',
+                'about.feature3': 'Su kullanımında %70 tasarruf',
+                'about.feature4': 'Karbon ayak izinde %60 azalma',
+                'about.feature5': '100% geri dönüştürülebilir çözümler',
+                'about.contact': 'Bizimle İletişime Geçin',
+                'problems.title': 'Tekstil Endüstrisinin Sorunları',
+                'problems.subtitle': 'Mevcut tekstil üretim modellerinin çevre ve toplum üzerindeki olumsuz etkileri',
+                'problems.water_stat': '2.700L',
+                'problems.water_desc': 'Bir adet pamuklu t-shirt için gereken su miktarı',
+                'problems.waste_stat': '92 Milyon Ton',
+                'problems.waste_desc': 'Yıllık küresel tekstil atığı',
+                'problems.emission_stat': '%10',
+                'problems.emission_desc': 'Küresel karbon emisyonlarının tekstil payı',
+                'problems.decompose_stat': '200 Yıl',
+                'problems.decompose_desc': 'Sentetik tekstillerin doğada çözünme süresi',
+                'solutions.title': 'Bizim Çözümlerimiz',
+                'solutions.subtitle': 'Sürdürülebilir tekstil üretimi için yenilikçi teknolojiler',
+                // Add more translations as needed...
+            },
+            en: {
+                'hero.title': 'TextileCircle',
+                'hero.subtitle': 'Revolutionary solutions for a sustainable future in textile industry',
+                'hero.reduce': 'REDUCE',
+                'hero.reduce_desc': 'Minimize consumption',
+                'hero.reuse': 'REUSE',
+                'hero.reuse_desc': 'Preserve value',
+                'hero.recycle': 'RECYCLE',
+                'hero.recycle_desc': 'Transform resources',
+                'hero.get_started': 'Get Started',
+                'hero.learn_more': 'Learn More',
+                'about.title': 'Reshaping the Future of Textiles',
+                'about.description1': 'TextileCircle is a pioneering technology company established to minimize the environmental impact of the textile industry and build a sustainable future.',
+                'about.description2': 'With our advanced technology solutions, we transform textile waste into valuable resources and implement production models in line with circular economy principles.',
+                'calculator.title': 'Wardrobe Environmental Impact Calculator',
+                'calculator.subtitle': 'Discover the environmental impact of your wardrobe and learn sustainable alternatives',
+                'calculator.form_title': 'Analyze Your Wardrobe',
+                'calculator.tops': 'Tops',
+                'calculator.bottoms': 'Bottoms',
+                'calculator.dresses': 'Dresses & Skirts',
+                'calculator.outerwear': 'Outerwear',
+                'calculator.cotton': 'Cotton',
+                'calculator.polyester': 'Polyester',
+                'calculator.wool': 'Wool',
+                'calculator.synthetic': 'Synthetic',
+                'calculator.denim': 'Denim',
+                'calculator.other': 'Other',
+                'calculator.silk': 'Silk',
+                'calculator.viscose': 'Viscose',
+                'calculator.leather': 'Leather',
+                'calculator.down': 'Down',
+                'calculator.calculate': 'Calculate Environmental Impact',
+                'calculator.empty_title': 'Waiting for Calculation',
+                'calculator.empty_desc': 'Enter the number of clothes in your wardrobe and click "Calculate"',
+                'calculator.results_title': 'Your Wardrobe\'s Environmental Impact',
+                'calculator.carbon_footprint': 'Carbon Footprint',
+                'calculator.water_usage': 'Water Consumption',
+                'calculator.land_usage': 'Land Usage',
+                'calculator.chemicals': 'Chemical Usage',
+                'calculator.chemicals_desc': 'Chemicals used in dyeing and processing',
+                'calculator.recommendations_title': 'Our Recommendations',
+                // Add more English translations...
+            }
+            // Add more languages (de, fr, es, it, ar, zh, ja, ru)...
+        };
+
+        // Current language
+        let currentLanguage = 'tr';
+
+        // Environmental impact data per material (kg CO2, liters water, etc.)
+        const impactData = {
+            cotton: { co2: 8.11, water: 2495, land: 2.2, chemicals: 0.03 },
+            polyester: { co2: 9.52, water: 70, land: 0, chemicals: 0.06 },
+            wool: { co2: 10.8, water: 500, land: 164, chemicals: 0.02 },
+            denim: { co2: 33.4, water: 3781, land: 3.8, chemicals: 0.08 },
+            silk: { co2: 4.6, water: 3000, land: 0.1, chemicals: 0.01 },
+            leather: { co2: 17.0, water: 17000, land: 326, chemicals: 0.15 },
+            down: { co2: 1.8, water: 500, land: 0.5, chemicals: 0.005 },
+            viscose: { co2: 3.8, water: 1200, land: 1.5, chemicals: 0.04 },
+            synthetic: { co2: 7.2, water: 60, land: 0, chemicals: 0.05 },
+            other: { co2: 5.0, water: 800, land: 1.0, chemicals: 0.03 }
+        };
+
+        // Calculate environmental impact
+        function calculateImpact() {
+            const inputs = document.querySelectorAll('.material-input input');
+            let totalImpact = {
+                co2: 0,
+                water: 0,
+                land: 0,
+                chemicals: 0,
+                totalItems: 0
+            };
+
+            inputs.forEach(input => {
+                const value = parseInt(input.value) || 0;
+                const material = input.id.split('-')[0];
+                
+                if (value > 0 && impactData[material]) {
+                    const impact = impactData[material];
+                    totalImpact.co2 += impact.co2 * value;
+                    totalImpact.water += impact.water * value;
+                    totalImpact.land += impact.land * value;
+                    totalImpact.chemicals += impact.chemicals * value;
+                    totalImpact.totalItems += value;
+                }
+            });
+
+            displayResults(totalImpact);
+        }
+
+        function displayResults(impact) {
+            const resultsContainer = document.getElementById('impact-results');
+            
+            if (impact.totalItems === 0) {
+                resultsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🌱</div>
+                        <h3 data-translate="calculator.empty_title">Hesaplama Bekleniyor</h3>
+                        <p data-translate="calculator.empty_desc">Gardırobunuzdaki kıyafet sayılarını girin ve "Hesapla" butonuna tıklayın</p>
+                    </div>
+                `;
+                return;
+            }
+
+            // Calculate comparisons
+            const carKm = Math.round(impact.co2 / 0.12); // Average car emission per km
+            const treesNeeded = Math.round(impact.co2 / 21); // Trees needed to offset CO2
+            const showers = Math.round(impact.water / 65); // Average shower uses 65L
+            const footballFields = Math.round(impact.land / 7140); // Football field = 7140 m²
+
+            resultsContainer.innerHTML = `
+                <h3 data-translate="calculator.results_title">Gardırobunuzun Çevre Etkisi</h3>
+                
+                <div class="impact-card">
+                    <div class="impact-header">
+                        <span class="impact-icon">🌍</span>
+                        <span class="impact-title" data-translate="calculator.carbon_footprint">Karbon Ayak İzi</span>
+                    </div>
+                    <div class="impact-value">${Math.round(impact.co2)} kg CO₂</div>
+                    <div class="impact-description" data-translate="calculator.carbon_comparison">
+                        ${carKm} km arabayla seyahat etmeye eşdeğer
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-header">
+                        <span class="impact-icon">💧</span>
+                        <span class="impact-title" data-translate="calculator.water_usage">Su Tüketimi</span>
+                    </div>
+                    <div class="impact-value">${Math.round(impact.water).toLocaleString()} L</div>
+                    <div class="impact-description" data-translate="calculator.water_comparison">
+                        ${showers} duş almaya eşdeğer su kullanımı
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-header">
+                        <span class="impact-icon">🌾</span>
+                        <span class="impact-title" data-translate="calculator.land_usage">Arazi Kullanımı</span>
+                    </div>
+                    <div class="impact-value">${Math.round(impact.land)} m²</div>
+                    <div class="impact-description" data-translate="calculator.land_comparison">
+                        ${footballFields || '1'} futbol sahası büyüklüğünde arazi
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-header">
+                        <span class="impact-icon">⚗️</span>
+                        <span class="impact-title" data-translate="calculator.chemicals">Kimyasal Kullanımı</span>
+                    </div>
+                    <div class="impact-value">${Math.round(impact.chemicals * 1000)} g</div>
+                    <div class="impact-description" data-translate="calculator.chemicals_desc">
+                        Boyama ve işleme süreçlerinde kullanılan kimyasallar
+                    </div>
+                </div>
+
+                ${getRecommendations(impact)}
+            `;
+
+            // Update translations for the dynamic content
+            updateTranslations();
+        }
+
+        function getRecommendations(impact) {
+            const recommendations = [];
+            
+            if (impact.co2 > 200) {
+                recommendations.push(currentLanguage === 'tr' ? 
+                    'Yeni kıyafet alımlarınızı azaltın ve mevcut kıyafetlerinizi daha uzun süre kullanın' :
+                    'Reduce new clothing purchases and use existing clothes longer');
+            }
+            
+            if (impact.water > 10000) {
+                recommendations.push(currentLanguage === 'tr' ?
+                    'Su tasarruflu üretim yöntemleri kullanan markları tercih edin' :
+                    'Choose brands that use water-efficient production methods');
+            }
+            
+            recommendations.push(currentLanguage === 'tr' ?
+                'Kullanmadığınız kıyafetleri bağışlayın veya ikinci el olarak satın' :
+                'Donate unused clothes or buy second-hand');
+                
+            recommendations.push(currentLanguage === 'tr' ?
+                'Organik ve sürdürülebilir materyalleri tercih edin' :
+                'Prefer organic and sustainable materials');
+                
+            recommendations.push(currentLanguage === 'tr' ?
+                'Kıyafetlerinizi düşük sıcaklıkta yıkayın ve doğal kurutma yöntemlerini kullanın' :
+                'Wash clothes at low temperatures and use natural drying methods');
+
+            return `
+                <div class="recommendations">
+                    <h4><span>💡</span> <span data-translate="calculator.recommendations_title">Önerilerimiz</span></h4>
+                    <ul>
+                        ${recommendations.map(rec => `<li>${rec}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        // Navigation functions
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Language functions
+        function toggleLanguageDropdown() {
+            const selector = document.querySelector('.language-selector');
+            selector.classList.toggle('active');
+        }
+
+        function changeLanguage(lang) {
+            currentLanguage = lang;
+            document.getElementById('currentLang').textContent = lang.toUpperCase();
+            
+            // Update all translatable elements
+            updateTranslations();
+            
+            // Close dropdown
+            document.querySelector('.language-selector').classList.remove('active');
+        }
+
+        function updateTranslations() {
+            const elements = document.querySelectorAll('[data-translate]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[currentLanguage] && translations[currentLanguage][key]) {
+                    element.textContent = translations[currentLanguage][key];
+                }
+            });
+        }
+
+        // FAQ functions
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Toggle current item
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Contact form
+        function submitContactForm(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                company: document.getElementById('company').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Here you would typically send the data to your server
+            console.log('Form submitted:', formData);
+            
+            // Show success message
+            alert(currentLanguage === 'tr' ? 'Mesajınız başarıyla gönderildi!' : 'Your message has been sent successfully!');
+            
+            // Reset form
+            event.target.reset();
+        }
+
+        // Pricing contact
+        function contactForPlan(plan) {
+            // Scroll to contact section
+            scrollToSection('contact');
+            
+            // Pre-fill message
+            setTimeout(() => {
+                const messageField = document.getElementById('message');
+                const planNames = {
+                    tr: {
+                        basic: 'Başlangıç',
+                        premium: 'Profesyonel', 
+                        enterprise: 'Kurumsal'
+                    },
+                    en: {
+                        basic: 'Basic',
+                        premium: 'Professional',
+                        enterprise: 'Enterprise'
+                    }
+                };
+                
+                const planName = planNames[currentLanguage][plan] || plan;
+                const message = currentLanguage === 'tr' 
+                    ? `${planName} planı hakkında bilgi almak istiyorum.`
+                    : `I would like to get information about the ${planName} plan.`;
+                
+                messageField.value = message;
+            }, 500);
+        }
+
+        // Close language dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const languageSelector = document.querySelector('.language-selector');
+            if (!languageSelector.contains(event.target)) {
+                languageSelector.classList.remove('active');
+            }
+        });
+
+        // Mobile navigation toggle
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        });
+
+        // Smooth scroll behavior for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(26, 95, 63, 0.95)';
+            } else {
+                header.style.background = 'linear-gradient(135deg, #1A5F3F, #2E8B57, #228B22)';
+            }
+        });
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateTranslations();
+        });
+    </script>
+</body>
+</html>
+                <!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TextileCircle - Azalt • Yeniden Kullan • Geri Dönüştür</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1A5F3F, #2E8B57, #228B22);
+            color: white;
+            padding: 0.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+            backdrop-filter: blur(15px);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            background: linear-gradient(45deg, #32CD32, #FFD700, #FF6347);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            cursor: pointer;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .nav-links a:hover {
+            color: #32CD32;
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Language Selector */
+        .language-selector {
+            position: relative;
+            margin-left: 1rem;
+        }
+
+        .language-btn {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 6px 12px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .language-btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            min-width: 200px;
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .language-selector.active .language-dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .language-option {
+            padding: 12px 20px;
+            color: #1A5F3F;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+
+        .language-option:hover {
+            background: #F0F8FF;
+        }
+
+        .language-option:first-child {
+            border-radius: 15px 15px 0 0;
+        }
+
+        .language-option:last-child {
+            border-radius: 0 0 15px 15px;
+        }
+        
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(26, 95, 63, 0.9), rgba(46, 139, 87, 0.85), rgba(34, 139, 34, 0.8)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800"><defs><radialGradient id="grad1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="%2332CD32" stop-opacity="0.8"/><stop offset="50%" stop-color="%23FFD700" stop-opacity="0.6"/><stop offset="100%" stop-color="%23FF6347" stop-opacity="0.9"/></radialGradient></defs><rect fill="url(%23grad1)" width="1400" height="800"/><circle fill="%2332CD32" cx="200" cy="150" r="80" opacity="0.4"/><circle fill="%23FFD700" cx="800" cy="300" r="120" opacity="0.5"/><circle fill="%23FF6347" cx="1100" cy="500" r="100" opacity="0.6"/><path fill="%232E8B57" d="M0,600 Q350,500 700,600 T1400,600 L1400,800 L0,800 Z" opacity="0.7"/></svg>');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .circular-animation {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            opacity: 0.3;
+            z-index: 1;
+        }
+        
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            animation: rotate 30s linear infinite;
+        }
+        
+        .circle-1 {
+            width: 600px;
+            height: 600px;
+            border: 3px solid #32CD32;
+            top: 0;
+            left: 0;
+        }
+        
+        .circle-2 {
+            width: 450px;
+            height: 450px;
+            border: 3px solid #FFD700;
+            top: 75px;
+            left: 75px;
+            animation-direction: reverse;
+            animation-duration: 25s;
+        }
+        
+        .circle-3 {
+            width: 300px;
+            height: 300px;
+            border: 3px solid #FF6347;
+            top: 150px;
+            left: 150px;
+            animation-duration: 20s;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-content h1 {
+            font-size: clamp(3rem, 6vw, 6rem);
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.6);
+            animation: fadeInUp 1s ease;
+        }
+        
+        .three-pillars {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.3s both;
+        }
+        
+        .pillar {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 2rem 3rem;
+            border-radius: 25px;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            min-width: 200px;
+        }
+        
+        .pillar:hover {
+            transform: translateY(-10px) scale(1.05);
+            background: rgba(255,255,255,0.2);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .pillar.reduce { border-color: #32CD32; }
+        .pillar.reuse { border-color: #FFD700; }
+        .pillar.recycle { border-color: #FF6347; }
+        
+        .pillar h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .pillar.reduce h3 { color: #32CD32; }
+        .pillar.reuse h3 { color: #FFD700; }
+        .pillar.recycle h3 { color: #FF6347; }
+        
+        .pillar-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .hero-content p {
+            font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+            margin: 2rem 0 3rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease 0.6s both;
+            opacity: 0.95;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.9s both;
+        }
+        
+        .cta-button {
+            background: linear-gradient(45deg, #32CD32, #228B22);
+            color: white;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(50, 205, 50, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s;
+        }
+        
+        .cta-button:hover::before {
+            left: 100%;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(50, 205, 50, 0.6);
+        }
+        
+        .cta-button.secondary {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+        }
+        
+        .cta-button.secondary:hover {
+            box-shadow: 0 20px 40px rgba(255, 215, 0, 0.6);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* About Section */
+        .about {
+            padding: 120px 0;
+            background: linear-gradient(to bottom, #F0F8FF, #F5FFFA);
+            position: relative;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #32CD32, #FFD700, #FF6347);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+            margin-top: 4rem;
+        }
+
+        .about-text h2 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            color: #1A5F3F;
+            margin-bottom: 2rem;
+            background: linear-gradient(45deg, #1A5F3F, #2E8B57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-text p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            list-style: none;
+            margin: 3rem 0;
+        }
+
+        .about-features li {
+            color: #1A5F3F;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 30px;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .about-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #32CD32;
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        .about-visual {
+            background: linear-gradient(135deg, #32CD32, #228B22);
+            border-radius: 30px;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 8rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(50, 205, 50, 0.3);
+        }
+
+        .about-visual::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(255,255,255,0.1) 1deg, transparent 2deg);
+            animation: rotate 20s linear infinite;
+        }
+        
+        /* Problem Section */
+        .problems {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #1A5F3F, #2E8B57);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .problems::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(255,255,255,0.03) 1deg, transparent 2deg);
+            animation: rotate 60s linear infinite;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(2.5rem, 4vw, 4.5rem);
+            color: white;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .wardrobe-calculator .section-title {
+            color: white;
+            margin-bottom: 3rem;
+            margin-top: 2rem;
+        }
+
+        .wardrobe-calculator .section-subtitle {
+            text-align: center;
+            font-size: 1.4rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.4rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 5px;
+            background: linear-gradient(45deg, #32CD32, #FFD700, #FF6347);
+            border-radius: 3px;
+        }
+        
+        .problems-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .problem-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-bottom: 5rem;
+        }
+        
+        .problem-stat {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 3rem 2rem;
+            border-radius: 25px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+        }
+        
+        .problem-stat:hover {
+            transform: translateY(-15px);
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+        
+        .problem-stat .icon {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+            color: #FF6347;
+        }
+        
+        .problem-stat h3 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #FFD700;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+        
+        .problem-stat p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Solutions Section */
+        .solutions {
+            padding: 120px 0;
+            background: linear-gradient(to bottom, #F0F8FF, #E8F5E8);
+        }
+
+        .solutions .section-title {
+            color: #1A5F3F;
+            background: linear-gradient(45deg, #1A5F3F, #2E8B57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .solutions .section-subtitle {
+            color: #666;
+        }
+
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .solution-card {
+            background: white;
+            border-radius: 25px;
+            padding: 3rem;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .solution-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+        }
+
+        .solution-card.reduce::before {
+            background: linear-gradient(45deg, #32CD32, #228B22);
+        }
+
+        .solution-card.reuse::before {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+        }
+
+        .solution-card.recycle::before {
+            background: linear-gradient(45deg, #FF6347, #DC143C);
+        }
+
+        .solution-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 70px rgba(0,0,0,0.15);
+        }
+
+        .solution-card .icon {
+            font-size: 5rem;
+            margin-bottom: 2rem;
+        }
+
+        .solution-card.reduce .icon { color: #32CD32; }
+        .solution-card.reuse .icon { color: #FFD700; }
+        .solution-card.recycle .icon { color: #FF6347; }
+
+        .solution-card h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #1A5F3F;
+        }
+
+        .solution-card p {
+            color: #666;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .solution-methods {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .solution-methods li {
+            padding: 1rem;
+            margin-bottom: 1rem;
+            background: #F8F9FA;
+            border-radius: 15px;
+            position: relative;
+            padding-left: 3rem;
+            transition: all 0.3s ease;
+        }
+
+        .solution-methods li:hover {
+            background: #E8F5E8;
+            transform: translateX(10px);
+        }
+
+        .solution-methods li::before {
+            content: '✓';
+            position: absolute;
+            left: 1rem;
+            color: #32CD32;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #1A5F3F, #2E8B57);
+            color: white;
+            position: relative;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .team-member {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.4s ease;
+        }
+
+        .team-member:hover {
+            transform: translateY(-15px);
+            background: rgba(255,255,255,0.15);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+
+        .member-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #32CD32, #FFD700);
+            margin: 0 auto 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            border: 4px solid rgba(255,255,255,0.3);
+        }
+
+        .team-member h4 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #FFD700;
+        }
+
+        .team-member .role {
+            font-size: 1.1rem;
+            color: #32CD32;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .team-member p {
+            font-size: 1rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 120px 0;
+            background: linear-gradient(to bottom, #F8F9FA, #E8F5E8);
+        }
+
+        .pricing .section-title {
+            color: #1A5F3F;
+            background: linear-gradient(45deg, #1A5F3F, #2E8B57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .pricing .section-subtitle {
+            color: #666;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 70px rgba(0,0,0,0.15);
+        }
+
+        .pricing-card.featured {
+            border: 3px solid #32CD32;
+            transform: scale(1.05);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-15px);
+        }
+
+        .pricing-header {
+            padding: 2.5rem;
+            text-align: center;
+            background: linear-gradient(135deg, #32CD32, #228B22);
+            color: white;
+        }
+
+        .pricing-card.premium .pricing-header {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+        }
+
+        .pricing-card.enterprise .pricing-header {
+            background: linear-gradient(135deg, #FF6347, #DC143C);
+        }
+
+        .pricing-card h4 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .pricing-price {
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .pricing-period {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .pricing-body {
+            padding: 3rem;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 3rem;
+        }
+
+        .pricing-features li {
+            color: #1A5F3F;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 30px;
+            font-size: 1.1rem;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #32CD32;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .pricing-button {
+            width: 100%;
+            background: linear-gradient(45deg, #1A5F3F, #2E8B57);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-button:hover {
+            background: linear-gradient(45deg, #0F4A2E, #1A5F3F);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(26, 95, 63, 0.4);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #FF6347, #DC143C);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255, 99, 71, 0.3);
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #1A5F3F, #2E8B57);
+            color: white;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            margin-top: 4rem;
+        }
+
+        .faq-item {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255,255,255,0.2);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: rgba(255,255,255,0.15);
+        }
+
+        .faq-question {
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.3rem;
+            font-weight: 600;
+            position: relative;
+        }
+
+        .faq-toggle {
+            font-size: 2rem;
+            color: #32CD32;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-answer {
+            padding: 0 2rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            padding: 0 2rem 2rem;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 120px 0;
+            background: linear-gradient(to bottom, #F0F8FF, #F5FFFA);
+        }
+
+        .contact .section-title {
+            color: #1A5F3F;
+            background: linear-gradient(45deg, #1A5F3F, #2E8B57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact .section-subtitle {
+            color: #666;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            margin-top: 4rem;
+            align-items: start;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 4rem 3rem;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h3 {
+            font-size: 2.5rem;
+            color: #1A5F3F;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            padding: 1.5rem;
+            background: #F8F9FA;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: #E8F5E8;
+            transform: translateX(10px);
+        }
+
+        .contact-item .icon {
+            font-size: 2.5rem;
+            color: #32CD32;
+            min-width: 60px;
+        }
+
+        .contact-item div h4 {
+            font-size: 1.3rem;
+            color: #1A5F3F;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-item div p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 4rem 3rem;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h3 {
+            font-size: 2.5rem;
+            color: #1A5F3F;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: #1A5F3F;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #E8F5E8;
+            border-radius: 15px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #F8F9FA;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #32CD32;
+            background: white;
+            box-shadow: 0 0 20px rgba(50, 205, 50, 0.1);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            width: 100%;
+            background: linear-gradient(45deg, #32CD32, #228B22);
+            color: white;
+            border: none;
+            padding: 18px 30px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(50, 205, 50, 0.3);
+        }
+
+        .submit-button:hover {
+            background: linear-gradient(45deg, #228B22, #006400);
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(50, 205, 50, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0F4A2E, #1A5F3F);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #32CD32;
+        }
+
+        .footer-section p,
+        .footer-section li {
+            margin-bottom: 1rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #32CD32;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 2rem;
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            font-size: 1.5rem;
+        }
+
+        .social-links a:hover {
+            background: #32CD32;
+            transform: translateY(-3px);
+        }
+
+        /* Wardrobe Calculator Section */
+        .wardrobe-calculator {
+            padding: 50px 0 120px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+            margin-top: 60px;
+        }
+
+        .wardrobe-calculator::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(255,255,255,0.05) 1deg, transparent 2deg);
+            animation: rotate 40s linear infinite;
+        }
+
+        .calculator-container {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: start;
+            margin-top: 6rem;
+        }
+
+        .calculator-form {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            padding: 3rem;
+            border-radius: 25px;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+
+        .calculator-form h3 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #FFD700;
+            text-align: center;
+        }
+
+        .clothing-category {
+            margin-bottom: 2.5rem;
+            padding: 2rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .category-icon {
+            font-size: 2rem;
+        }
+
+        .category-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #32CD32;
+        }
+
+        .material-inputs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .material-input {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .material-input label {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.9);
+            font-weight: 500;
+        }
+
+        .material-input input {
+            padding: 10px 12px;
+            border: 1px solid rgba(255,255,255,0.3);
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            color: white;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .material-input input:focus {
+            outline: none;
+            border-color: #32CD32;
+            background: rgba(255,255,255,0.2);
+            box-shadow: 0 0 15px rgba(50, 205, 50, 0.3);
+        }
+
+        .material-input input::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .calculate-button {
+            width: 100%;
+            background: linear-gradient(45deg, #32CD32, #228B22);
+            color: white;
+            border: none;
+            padding: 18px 30px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(50, 205, 50, 0.3);
+            margin-top: 2rem;
+        }
+
+        .calculate-button:hover {
+            background: linear-gradient(45deg, #228B22, #006400);
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(50, 205, 50, 0.4);
+        }
+
+        .impact-results {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            padding: 3rem;
+            border-radius: 25px;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+            min-height: 600px;
+        }
+
+        .impact-results h3 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #FFD700;
+            text-align: center;
+        }
+
+        .impact-card {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            border-left: 5px solid #FF6347;
+            transition: all 0.3s ease;
+        }
+
+        .impact-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateX(5px);
+        }
+
+        .impact-card.positive {
+            border-left-color: #32CD32;
+        }
+
+        .impact-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .impact-icon {
+            font-size: 2.5rem;
+        }
+
+        .impact-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .impact-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #FFD700;
+            margin-bottom: 0.5rem;
+        }
+
+        .impact-description {
+            font-size: 1rem;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+
+        .recommendations {
+            background: rgba(50, 205, 50, 0.1);
+            border: 1px solid rgba(50, 205, 50, 0.3);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+
+        .recommendations h4 {
+            color: #32CD32;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .recommendations ul {
+            list-style: none;
+        }
+
+        .recommendations li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-left: 25px;
+            opacity: 0.95;
+        }
+
+        .recommendations li::before {
+            content: '💡';
+            position: absolute;
+            left: 0;
+        }
+
+        .empty-state {
+            text-align: center;
+            opacity: 0.7;
+            padding: 3rem 2rem;
+        }
+
+        .empty-state-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .calculator-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .material-inputs {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .three-pillars {
+                flex-direction: column;
+                align-items: center;
+                gap: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .mt-4 { margin-top: 4rem; }
+        .mb-4 { margin-bottom: 4rem; }
+        .hidden { display: none; }
